@@ -1,6 +1,6 @@
 ---
 title: "TAMIR R."
-description: "London, UK.\n\n
+description: "Product Design Engineer\n\n
 
-Product Design Engineer."
+London, UK"
 ---
